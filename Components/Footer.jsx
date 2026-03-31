@@ -12,7 +12,7 @@ const Footer = () => {
         <div className="follow">
           <h5>Follow Us On</h5>
           {/* <a href=" "> <li><Image src="" alt=""> Facebook</li></a> */}
-          <a href="https://www.youtube.com/channel/UCYII-e3_z-lz1-R9JeI-otg">
+          <a href="#">
             {" "}
             <li
               style={{
